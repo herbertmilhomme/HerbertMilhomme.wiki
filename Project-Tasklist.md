@@ -2,7 +2,7 @@
 
 ## Security
 * [ ] Audit Trail
-* [ ] Captcha
+* [x] Captcha
 * [ ] Content Approval
 * [ ] Email Verification
 * [ ] Granular Privileges
@@ -32,8 +32,8 @@
 * [ ] Pluggable API
 * [ ] Professional Hosting
 * [ ] Professional Services
-* [ ] Public Forum
-* [x] Public Mailing List
+* [x] Public Forum
+* [ ] Public Mailing List
 * [ ] Test Framework
 * [ ] Third-Party Developers
 * [ ] Users Conference
