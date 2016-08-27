@@ -1,5 +1,5 @@
 ###Application Server
-IIS 7
+ASP.NET 4.0
 ###Approximate Cost
 ###Database    
 MS SQL 2008+
@@ -12,4 +12,4 @@ C-Sharp/C#
 ###Root Access
 ###Shell Access
 ###Web Server
-None
+IIS 7
