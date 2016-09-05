@@ -6,3 +6,4 @@
 
 ## Alpha:0.0.0 - Goal: Debug; resolve and remove bugs, glitches, issues and errors, for stable web presentation.
 * 0.0.0 - Initial Commit; Starting place. Github will begin to mirror and copy [website](http://www.herbertmilhomme.com)
+* 0.0.1 - Corrected some minor syntax errors in the readme.markdown file.
