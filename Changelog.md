@@ -10,3 +10,4 @@
 * 0.0.2 - Fixed the 404 redirect bug on the home page mentioned in issue #1. Changed the URL to point to GitHub Profile.
 * 0.0.3 - Readme file includes resource assets under [credits](https://github.com/herbertmilhomme/HerbertMilhomme#credits).
 * 0.0.4 - Removed stacking jquery, corrected issue #2, and replaced intended design with an `iframe`. Relocated URL link to "/Contacts/index"
+* 0.0.5 - Fixed issue #4 by replacing __empty/null__ values with [_default_ value](http://stackoverflow.com/a/33639519)
