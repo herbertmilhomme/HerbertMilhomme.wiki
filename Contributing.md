@@ -6,9 +6,9 @@ Looking to contribute something to this project? **Here's how you can help.**
 
 ## Requesting new web-applications
 
-New icons mostly start as requests by the [Font Awesome community on GitHub](../../issues). Want to request a new icon? Here are some things to keep in mind:
+New applications mostly start as requests by the [Websites with C# community on GitHub](../../issues). Want to request a new icon? Here are some things to keep in mind:
 
-1. Please be nice. Font Awesome is a happy place.
+1. Please be nice. Websites w/ C# is a happy place.
 2. Please feel free to request comprehensive sets of icons related to a very specific field.
 3. Please [search](../../search?type=Issues) to see if your icon request already exists. If a request is found, please add a 👍 reaction to that one.
 4. Please make requests for single application, unless you are requesting a couple of strictly related features (e.g., eCommerce with Wish-List, Favorites, Comparing Prices/Features).
